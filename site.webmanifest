@@ -1,0 +1,14 @@
+{
+  "name": "Magno Locações",
+  "short_name": "Magno",
+  "description": "Aluguel de moto CG 160 em Goiânia e Aparecida de Goiânia",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#F4F6F5",
+  "theme_color": "#0B3D91",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
